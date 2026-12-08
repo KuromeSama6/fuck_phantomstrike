@@ -10,12 +10,12 @@ pub struct Config {
     pub steam_path: PathBuf,
 
     /// The frequency (in milliseconds) at which to read from the log file.
-    #[arg(short, long, default_value_t = 50)]
+    #[arg(short, long, default_value_t = 5)]
     pub update_frequency_ms: u64,
 
     #[arg(long, default_value_t = 100)]
     pub parry_delay_min_ms: u64,
-    #[arg(long, default_value_t = 200)]
+    #[arg(long, default_value_t = 150)]
     pub parry_delay_max_ms: u64,
     
     #[arg(long, default_value_t = 0x21)]

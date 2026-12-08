@@ -18,10 +18,11 @@ This program does three simple things:
 
 1. Launch *Deadlock* with the `-condebug` and `+snd_showstart 1` options.
 2. Launch this program.
+3. Bind your parry key to `F`.
 
-# Anticheat Compatibility
+# Note on Proof of Concept
 
-*Deadlock* uses the VAC. Anticheat compatibility is currently unknown.
+This program is a proof of concept. Use of this program is not possible in a cheat-disabled (`sv_cheats=0`) server, as the `snd_showstart` convar is disabled. This includes all official game servers (standard, ranked, Street Brawl, etc.).
 
 # Notes
 
